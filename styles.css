@@ -1,0 +1,343 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0rem;
+    font-family: "Montserrat", sans-serif;
+    
+    
+}
+
+body {
+    /*background-color: rgb(92, 109, 131);*/
+    background-color: #3a4552;
+    
+}
+
+.kokot {
+    background-image: url(obrázky/strankyyyqqqq.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    z-index: -8;
+    animation: img-load 1s ease-in 1000ms forwards;
+    opacity: 0;
+    position: absolute;
+    filter: blur(100%);
+    top: 0;
+    
+}
+
+.kokott {
+    top: 0;
+    background-image: url(obrázky/strankyyyqqqdesaturated.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+    z-index: -10;
+    position: absolute;
+    opacity: 1;
+    filter: blur(5px);
+    
+}
+
+header {
+    height: 100vh;
+}
+
+.box {
+    position: sticky;
+    display: flex;
+    justify-content: space-between;
+    
+    top: 0;
+    z-index: 99999;
+    width: 100%;
+    font-size: 3vw;
+    padding: 1rem 0rem;
+    opacity: 0;
+    animation: img-load 2s ease-in forwards;
+    transition:  0.25s;
+    padding-left: 5%;
+    width: 90%;
+    
+}
+
+
+
+.pismo {
+    
+    top: 0;
+    font-weight: 300;
+    color: white;
+    opacity: 0.75;
+    text-align: center;
+    padding: 0.5vw 0vw;
+    width: 12vw;
+    transition:  0.25s;
+}
+
+.pismo:hover {
+    background-color: rgba(255, 255, 255, 0.0);
+    border-bottom: solid 5px white;
+    border-radius: 0.0rem;
+    filter: saturate(0%);
+    font-size: 3.5vw;
+    width: 15vw;
+    transition: 0.5s
+}
+
+.box:hover {
+    background-color: rgba(0, 0, 0, 0.0);
+    transition: 0.25s 0.25s
+}
+
+.pozadi {
+    background-color: aqua;
+}
+
+
+
+@keyframes img-load {
+    0% {
+        opacity: 0;
+        filter: blur(10px);
+    }
+
+    100% {
+        filter: blur(0px);
+        opacity: 1;
+        animation-fill-mode: forwards;
+    }
+}
+
+.h6 {
+    font-weight: 500;
+    font-style: normal;
+}
+
+.hh  {
+    font-weight: 300;
+    animation: img-load 2s ease-in 2000ms forwards;
+}
+
+.a {
+    margin-left: 14vw;
+}
+
+.b {}
+
+
+
+.hhh {
+    
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    z-index: 99999;
+    font-size: 3vw;
+    font-weight: 500;
+    color: rgb(236, 236, 236);
+    opacity: 0;
+    position: relative;
+    bottom: 5rem;
+    
+    right: 6%;
+    animation: img-load 2s ease-in 2000ms forwards;
+    
+}
+
+
+
+
+.flex {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+
+.grid {
+    margin-top: -2.2vw;
+    padding: 3rem;
+    width: 1000px;
+    height: 1700px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 740px;
+    grid-gap: 1rem;
+    
+    animation: fade-in linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+    overflow: hidden;
+}
+
+.img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.imgb {
+    margin-top: 20rem;
+    animation: fade-in linear;
+}
+
+
+
+
+
+.imgc {
+    top: 0;
+    right: 0;
+    width: 75%;
+    justify-self: end;
+    padding: 0rem;
+}
+
+
+@keyframes fade-in {
+    from {scale: 0.8; opacity: 0;}
+    to {scale: 1;opacity: 1;}
+}
+
+.hidden {
+    transform: translatey(+50%);
+    filter: blur(10px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.show {
+    transform: translatey(0%);
+    filter: blur(0px);
+    opacity: 1;
+}
+  
+
+.nabidka {
+    right: 0;
+    position: relative;
+    bottom: 0;
+    padding: 3rem;
+    font-size: 3vw;
+    text-align: center;
+    color: aliceblue;
+}
+
+.nabidkaa {
+    width: 35vw;
+    top: 30rem;
+    font-weight: 300;
+    height: 200px;
+    padding-top: 3rem;
+    margin-top: -0rem;
+    z-index: -12;
+}
+
+
+.p1 {
+    width: 35vw;
+    font-size: 1.5vw;
+    
+    top: 20rem;
+    font-weight: 300;
+    justify-self: center;
+    z-index: -11;
+    margin-top: -0rem;
+    align-self: center;
+    position: center;
+    margin: -15rem auto 0rem auto;
+}
+
+.ne {
+    height: 1000px;
+}
+
+.sticky {
+    position: sticky;
+    top: 50vh;
+    z-index: -13;
+    margin-top: -25rem;
+}
+
+
+
+@media (max-width: 1900px) {
+
+    
+    .grid {
+        grid-template-rows: 38.541666vw;
+        width: 52.0833vw;
+        justify-self: center;
+        left: 50%;
+    }    
+    
+    .img {
+        width: 25.625vw;
+    }
+
+    .imga {
+        justify-self: end;
+    }
+
+    .imgb {
+        margin-top: 16.666vw;
+    }
+
+    .imgc {
+        width: 19.218vw;
+    }
+}
+
+@media (max-width: 1300px) {
+    .nabidka {
+        background-color: aqua;
+    }
+
+    .flex {
+        display: flex;
+        justify-content: space-around  ;
+        overflow: hidden;
+        flex-direction: column;
+        align-items: center;
+        
+    }
+
+    .grid {
+        grid-gap: 1rem;
+        grid-template-rows: 65vw ;
+        width:90vw;
+        overflow: hidden;
+        padding: 3rem 0rem 0rem 0rem;
+    }
+
+    .img {
+        width: 100%;
+    }
+
+    .imgb {
+        margin-top: 25vw;
+    }
+
+    .imgc {
+        width: 75%;
+    }
+    
+
+    .box {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0rem;
+    }
+
+    .pismo {
+        font-size: 5rem;
+        width: 100px;
+    }
+}
